@@ -4,7 +4,9 @@
   "description": "",
   "scripts": {
     "start": "parcel index.html",
-    "build": "parcel build index.html"
+    "build": "parcel build index.html --public-url /HW-17/",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "repository": {
     "type": "git",
@@ -23,5 +25,8 @@
   },
   "overrides": {
     "@lezer/lr": "1.4.13"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
