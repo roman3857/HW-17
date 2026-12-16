@@ -1,0 +1,27 @@
+{
+  "name": "hw-17",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roman3857/HW-17.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/roman3857/HW-17/issues"
+  },
+  "homepage": "https://github.com/roman3857/HW-17#readme",
+  "dependencies": {
+    "axios": "^1.22.0",
+    "parcel": "^2.16.4"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  }
+}
